@@ -250,6 +250,33 @@ h2{font-size:1.45em}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
 
+/* closer 3D idea */
+.slide.closer{padding:0 0 max(5.6em,4.6rem);align-items:stretch}
+.slide.closer .wrap{margin:0;max-width:none;width:100%;height:100%;position:relative;gap:0;display:block}
+.idea-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.idea-copy{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7em;padding:1.5em 1.5em 5.5em;text-align:center;opacity:0;transform:translateY(1.1em) scale(.98);pointer-events:none;transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.idea-copy.show{opacity:1;transform:none}
+.idea-copy .brand{font:800 clamp(2.2em,8vw,5em)/1 var(--kufi);letter-spacing:.02em;background:linear-gradient(100deg,#fff,var(--em) 55%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;direction:ltr;text-shadow:0 0 40px rgba(46,230,182,.28)}
+.idea-tag{font:600 1.05em/1.6 var(--kufi);color:var(--mu);max-width:22em;text-wrap:balance}
+.idea-pillars{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:.7em;width:min(54em,100%);margin-top:1em;position:relative}
+.idea-pillars::before{content:"";position:absolute;top:-.75em;left:12%;right:12%;height:2px;background:linear-gradient(90deg,transparent,var(--em),var(--gold),var(--cy),transparent);opacity:.8}
+.idea-pillars li{position:relative;padding:1em .8em .9em;border-radius:1em;border:1px solid var(--line);background:linear-gradient(150deg,rgba(255,255,255,.12),rgba(255,255,255,.04));font:700 .95em/1.5 var(--kufi);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 10px 28px rgba(0,0,0,.28)}
+.idea-pillars li::before{content:"";position:absolute;top:-.85em;right:50%;transform:translateX(50%);width:.7em;height:.7em;border-radius:50%;background:linear-gradient(135deg,var(--em),var(--gold));box-shadow:0 0 .8em var(--em)}
+.idea-replay{all:unset;position:absolute;left:50%;bottom:max(5.2em,5rem);transform:translateX(-50%);z-index:5;cursor:pointer;font:700 .85em var(--kufi);color:#06201c;background:linear-gradient(120deg,var(--gold),#fff1c9);padding:.55em 1.25em;border-radius:99px;box-shadow:0 0 1.4em rgba(230,187,106,.4);pointer-events:auto}
+.idea-replay:hover,.idea-replay:focus-visible{filter:brightness(1.08)}
+.slide.idea-fallback .idea-copy{opacity:1;transform:none}
+@media (max-aspect-ratio:1/1),(max-width:760px){
+.slide.closer{padding:0 0 max(5.2em,5.2rem)}
+.idea-copy{padding:1.1em .9em 5.4em;gap:.5em}
+.idea-copy .brand{font-size:clamp(1.8em,14vw,3.2em)}
+.idea-tag{font-size:.88em;line-height:1.5}
+.idea-pillars{grid-template-columns:1fr;gap:.45em;margin-top:.7em}
+.idea-pillars::before{display:none}
+.idea-pillars li{padding:.7em .8em;font-size:.86em}
+.idea-pillars li::before{display:none}
+.idea-replay{bottom:max(4.8em,4.6rem);font-size:.8em;padding:.45em 1em}
+}
+
 </style>
 </head>
 <body>
@@ -361,15 +388,38 @@ h2{font-size:1.45em}
 <article class="card v rv" style="--d:3"><img class="ico" src="assets/image21.png" alt="" width="64" height="64"><h3>الاستحواذ الاستراتيجي</h3></article>
 <article class="card v rv" style="--d:4"><img class="ico" src="assets/image21.png" alt="" width="64" height="64"><h3>دخول صناديق النمو (<bdi>Growth Equity</bdi>)</h3></article>
 <article class="card v rv" style="--d:5"><img class="ico" src="assets/image21.png" alt="" width="64" height="64"><h3>الطرح العام (<bdi>IPO</bdi>)</h3></article>
+</div></div></section>
+<section class="slide closer" aria-label="شريحة 22"><div class="wrap"><canvas class="idea-canvas" id="idea3d" aria-hidden="true"></canvas>
+<div class="idea-copy" id="ideaCopy">
+<div class="brand">BIO SAND</div>
+<p class="idea-tag">منظومة سعودية للتقنية الحيوية والذكاء السريري</p>
+<ul class="idea-pillars">
+<li>منصة الذكاء السريري (<bdi>Detect &amp; Predict</bdi>)</li>
+<li>مصنع البروتينات والإنزيمات (<bdi>Manufacture</bdi>)</li>
+<li>المختبر الجيني السيادي (<bdi>Genomics Lab</bdi>)</li>
+</ul>
 </div>
-<div class="card gold v rv" style="--d:6" style="align-items:flex-start"><span class="tag">للتواصل الرسمي</span><div class="chips"><span class="chip g">أ. علي محمد إسماعيل (الممثل الرسمي)</span><span class="chip g">م. سامر العايدي (الرئيس التنفيذي)</span><span class="chip g"><bdi>BIOSAND.SA</bdi></span></div></div></div></section>
+<button type="button" class="idea-replay" id="ideaReplay">إعادة الحركة</button>
+</div></section>
+<section class="slide " aria-label="شريحة 23"><div class="wrap"><header class="hd"><span class="kicker rv" style="--d:0">للتواصل الرسمي</span><h2 class="rv" style="--d:1">لنكمل الخطوة التالية معاً</h2></header>
+<div class="card gold v rv" style="--d:3" style="align-items:flex-start">
+<span class="tag">الممثلون المعتمدون</span>
+<div class="chips">
+<span class="chip g">أ. علي محمد إسماعيل (الممثل الرسمي)</span>
+<span class="chip g">م. سامر العايدي (الرئيس التنفيذي)</span>
+<span class="chip g"><bdi>BIOSAND.SA</bdi></span>
+</div>
+</div>
+</div></section>
 </main>
 <nav class="nav" aria-label="التنقل بين الشرائح">
 <button id="prev" aria-label="السابق" title="السابق"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
-<span class="cnt" id="cnt">1 / 21</span>
+<span class="cnt" id="cnt">1 / 23</span>
 <button id="next" aria-label="التالي" title="التالي"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
 <button id="fs" aria-label="ملء الشاشة" title="ملء الشاشة"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
 </nav>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.min.js"></script>
+<script>window.THREE||document.write('<script src="assets/three-0.160.1.min.js"><\/script>')</script>
 <script>
 (function(){
 const D=document,slides=[...D.querySelectorAll('.slide')],N=slides.length;
@@ -394,6 +444,7 @@ function go(i,instant){
   history.replaceState(null,'','#'+(i+1));
   window.__fx&&window.__fx.set(i,slides[i].classList.contains('cover'));
   countUp(slides[i]);
+  window.__idea&&window.__idea.onGo(i,slides[i]);
 }
 prev.onclick=()=>go(cur-1);next.onclick=()=>go(cur+1);
 D.getElementById('fs').onclick=()=>{const e=D.documentElement;D.fullscreenElement?D.exitFullscreen():(e.requestFullscreen&&e.requestFullscreen())};
@@ -434,6 +485,7 @@ addEventListener('resize',size);size();
 const portrait=()=>H>W*0.95;
 window.__fx={set(i,cover){const p=portrait();
   if(cover)tg=p?{x:.5,r:.2,a:.55}:{x:.2,r:.1,a:.95};
+  else if(slides[i]&&slides[i].classList.contains('closer'))tg={x:.5,r:.08,a:0};
   else tg=p?{x:i%2?.9:.1,r:.16,a:.16}:{x:i%2?.045:.955,r:.045,a:.34}}};
 function frame(now){
   if(!run){return}
@@ -465,6 +517,250 @@ function frame(now){
 D.addEventListener('visibilitychange',()=>{run=!D.hidden;if(run){last=performance.now();requestAnimationFrame(frame)}});
 window.__fx.set(Math.max(0,cur),slides[Math.max(0,cur)].classList.contains('cover'));cfg={...tg};
 if(reduce){frame(performance.now());run=false}else requestAnimationFrame(frame);
+})();
+
+</script>
+<script>
+(function(){
+  const D=document;
+  const canvas=D.getElementById('idea3d');
+  const copy=D.getElementById('ideaCopy');
+  const replay=D.getElementById('ideaReplay');
+  const slide=canvas&&canvas.closest('.slide');
+  if(!canvas||!slide) return;
+  const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const DUR=12500;
+  let mode='off', renderer, scene, camera, group, points, tubes=[], rungMesh;
+  let raf=0, t0=0, playing=false, W=0, H=0, dpr=1;
+  let pos0, posProt, posEnd, posCur, attr;
+
+  function ease(p){return p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2}
+  function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+  function mix(a,b,t){return a+(b-a)*t}
+  function canGL(){
+    if(!window.THREE) return false;
+    try{
+      const c=D.createElement('canvas');
+      const gl=c.getContext('webgl',{failIfMajorPerformanceCaveat:false})||c.getContext('experimental-webgl');
+      return !!gl;
+    }catch(e){return false}
+  }
+  function fallback(){
+    mode='fallback';
+    canvas.style.display='none';
+    slide.classList.add('idea-fallback');
+    if(copy) copy.classList.add('show');
+  }
+  function helixPts(phase,n,turns,R,H){
+    const a=new Float32Array((n+1)*3);
+    for(let i=0;i<=n;i++){
+      const t=i/n, ang=t*turns*Math.PI*2+phase;
+      a[i*3]=Math.sin(ang)*R;
+      a[i*3+1]=(t-.5)*H;
+      a[i*3+2]=Math.cos(ang)*R;
+    }
+    return a;
+  }
+  function proteinPts(n){
+    const a=new Float32Array((n+1)*3);
+    for(let i=0;i<=n;i++){
+      const u=i/n*Math.PI*2*4;
+      const r=1.15+.4*Math.sin(u*2)+.18*Math.sin(u*5);
+      a[i*3]=r*Math.sin(u);
+      a[i*3+1]=.85*Math.sin(u*2)*.7 + .25*Math.cos(u*3);
+      a[i*3+2]=r*Math.cos(u*1.15)*.9;
+    }
+    return a;
+  }
+  function endPts(n){
+    /* attractors: center title + three pillars (left, mid, right in view space later mapped) */
+    const a=new Float32Array((n+1)*3);
+    const hubs=[[0,1.15,0],[-2.4,-1.15,0],[0,-1.15,0],[2.4,-1.15,0]];
+    for(let i=0;i<=n;i++){
+      const h=hubs[i%4], j=Math.floor(i/4), sp=0.18;
+      const ang=j*1.7+i;
+      a[i*3]=h[0]+Math.cos(ang)*sp*(1+(j%5)*.12);
+      a[i*3+1]=h[1]+Math.sin(ang)*sp*.6;
+      a[i*3+2]=h[2]+Math.sin(ang*1.3)*sp*.5;
+    }
+    return a;
+  }
+  function makeTube(pts, color, radius, segs){
+    const v=[];
+    for(let i=0;i<pts.length;i+=3) v.push(new THREE.Vector3(pts[i],pts[i+1],pts[i+2]));
+    const curve=new THREE.CatmullRomCurve3(v,false,'catmullrom',0.15);
+    const geo=new THREE.TubeGeometry(curve, Math.min(160,v.length*2), radius, segs, false);
+    const mat=new THREE.MeshPhysicalMaterial({
+      color, metalness:.35, roughness:.22, clearcoat:.8, clearcoatRoughness:.2,
+      emissive:color, emissiveIntensity:.22, transparent:true, opacity:0
+    });
+    return new THREE.Mesh(geo, mat);
+  }
+  function init(){
+    if(!canGL()){fallback();return}
+    try{
+      const mobile=innerWidth<760||innerHeight>innerWidth*1.05;
+      const n=mobile?180:280;
+      const turns=7, R=1.05, HH=8.6;
+      renderer=new THREE.WebGLRenderer({canvas, antialias:!mobile, alpha:true, powerPreference:'low-power'});
+      renderer.setClearColor(0x000000,0);
+      renderer.outputColorSpace=THREE.SRGBColorSpace||THREE.sRGBEncoding;
+      scene=new THREE.Scene();
+      camera=new THREE.PerspectiveCamera(42,1,0.08,80);
+      group=new THREE.Group();
+      scene.add(group);
+      const a=helixPts(0,n,turns,R,HH), b=helixPts(Math.PI,n,turns,R,HH);
+      const tubeSeg=mobile?5:7;
+      const tA=makeTube(a,0x2ee6b6,0.075,tubeSeg);
+      const tB=makeTube(b,0xe6bb6a,0.075,tubeSeg);
+      tubes=[tA,tB]; group.add(tA,tB);
+      /* rungs */
+      const rungN=mobile?18:28;
+      const rGeo=new THREE.CylinderGeometry(0.03,0.03,1,6);
+      const rMat=new THREE.MeshPhysicalMaterial({color:0x52d6ff, metalness:.4, roughness:.25, emissive:0x52d6ff, emissiveIntensity:.15, transparent:true, opacity:0});
+      rungMesh=new THREE.InstancedMesh(rGeo,rMat,rungN);
+      const dummy=new THREE.Object3D(), mid=new THREE.Vector3(), up=new THREE.Vector3();
+      for(let i=0;i<rungN;i++){
+        const k=Math.round((i+.5)/rungN*n)*3;
+        const ax=a[k],ay=a[k+1],az=a[k+2], bx=b[k],by=b[k+1],bz=b[k+2];
+        mid.set((ax+bx)/2,(ay+by)/2,(az+bz)/2);
+        const len=Math.hypot(bx-ax,by-ay,bz-az)||1;
+        dummy.position.copy(mid);
+        dummy.scale.set(1,len,1);
+        dummy.lookAt(bx,by,bz);
+        dummy.rotateX(Math.PI/2);
+        dummy.updateMatrix();
+        rungMesh.setMatrixAt(i,dummy.matrix);
+      }
+      group.add(rungMesh);
+      /* particles follow same points (both strands) */
+      const count=(n+1)*2;
+      pos0=new Float32Array(count*3);
+      pos0.set(a,0); pos0.set(b,a.length);
+      posProt=new Float32Array(count*3);
+      const p1=proteinPts(n), p2=proteinPts(n);
+      /* second chain slightly offset */
+      for(let i=0;i<=n;i++){ p2[i*3]+=.35; p2[i*3+1]-=.15; p2[i*3+2]+=.28; }
+      posProt.set(p1,0); posProt.set(p2,p1.length);
+      posEnd=endPts(count-1);
+      posCur=new Float32Array(pos0);
+      const g=new THREE.BufferGeometry();
+      attr=new THREE.BufferAttribute(posCur,3);
+      g.setAttribute('position',attr);
+      const cols=new Float32Array(count*3);
+      for(let i=0;i<count;i++){
+        const gold=i>=n+1;
+        cols[i*3]=gold?0.90:0.18; cols[i*3+1]=gold?0.73:0.90; cols[i*3+2]=gold?0.42:0.71;
+      }
+      g.setAttribute('color',new THREE.BufferAttribute(cols,3));
+      points=new THREE.Points(g,new THREE.PointsMaterial({
+        size:mobile?0.085:0.07, vertexColors:true, transparent:true, opacity:0,
+        depthWrite:false, blending:THREE.AdditiveBlending, sizeAttenuation:true
+      }));
+      group.add(points);
+      const amb=new THREE.AmbientLight(0xb8fff0,0.55);
+      const key=new THREE.DirectionalLight(0xffffff,1.15); key.position.set(4,6,8);
+      const fill=new THREE.DirectionalLight(0x52d6ff,0.45); fill.position.set(-6,-2,4);
+      const rim=new THREE.DirectionalLight(0xe6bb6a,0.4); rim.position.set(0,4,-6);
+      scene.add(amb,key,fill,rim);
+      mode='webgl';
+      size();
+    }catch(e){
+      fallback();
+    }
+  }
+  function size(){
+    if(mode!=='webgl'||!renderer) return;
+    const r=slide.getBoundingClientRect();
+    W=Math.max(1,r.width); H=Math.max(1,r.height);
+    dpr=Math.min(devicePixelRatio||1,1.5);
+    renderer.setPixelRatio(dpr);
+    renderer.setSize(W,H,false);
+    camera.aspect=W/H; camera.updateProjectionMatrix();
+  }
+  function setCopy(on){ if(copy) copy.classList.toggle('show',!!on); }
+  function applyPhase(u){
+    /* u 0..1 over DUR */
+    const rot=u*Math.PI*1.15;
+    group.rotation.y=rot;
+    group.rotation.x=Math.sin(u*Math.PI)*0.12;
+    /* camera path */
+    let camX=0,camY=0,camZ=16, lookY=0, lookZ=0, fov=42, tubeOp=0, rungOp=0, ptsOp=0;
+    if(u<.18){
+      const e=ease(u/.18);
+      tubeOp=e; rungOp=e*.9; camZ=mix(18,14,e); camY=0;
+    }else if(u<.38){
+      const e=ease((u-.18)/.20);
+      tubeOp=1; rungOp=.9; camZ=mix(14,5.2,e); camY=mix(0,-1.2,e);
+      group.scale.setScalar(mix(1,1.25,e));
+    }else if(u<.58){
+      const e=ease((u-.38)/.20);
+      tubeOp=1; rungOp=mix(.9,.2,e); camZ=mix(5.2,0.55,e); camY=mix(-1.2,0,e);
+      lookY=mix(0,2.8,e); fov=mix(42,62,e);
+      group.scale.setScalar(1.25);
+    }else if(u<.78){
+      const e=ease((u-.58)/.20);
+      tubeOp=mix(1,0,e); rungOp=mix(.2,0,e); ptsOp=mix(.15,1,e);
+      camZ=mix(0.55,9,e); camY=mix(0,0.4,e); fov=mix(62,40,e);
+      group.scale.setScalar(mix(1.25,1,e));
+      /* helix -> protein */
+      for(let i=0;i<posCur.length;i++) posCur[i]=mix(pos0[i],posProt[i],e);
+      attr.needsUpdate=true;
+    }else{
+      const e=ease((u-.78)/.22);
+      tubeOp=0; rungOp=0; ptsOp=mix(1,.85,e);
+      camZ=mix(9,11.5,e); camY=0; fov=40;
+      group.rotation.y=rot+e*.3;
+      for(let i=0;i<posCur.length;i++) posCur[i]=mix(posProt[i],posEnd[i],e);
+      attr.needsUpdate=true;
+    }
+    camera.fov=fov; camera.updateProjectionMatrix();
+    camera.position.set(camX,camY,camZ);
+    camera.lookAt(0,lookY,lookZ);
+    tubes.forEach(t=>{t.material.opacity=tubeOp});
+    if(rungMesh) rungMesh.material.opacity=rungOp;
+    if(points) points.material.opacity=ptsOp;
+    setCopy(u>.86);
+  }
+  function frame(now){
+    if(!playing||mode!=='webgl') return;
+    const u=clamp((now-t0)/DUR,0,1);
+    applyPhase(reduce?1:u);
+    renderer.render(scene,camera);
+    if(u>=1){playing=false;raf=0;return}
+    raf=requestAnimationFrame(frame);
+  }
+  function play(fromStart){
+    if(mode==='off') init();
+    if(mode==='fallback'){ setCopy(true); return; }
+    if(mode!=='webgl') return;
+    size();
+    if(fromStart!==false){ t0=performance.now(); setCopy(reduce); }
+    else if(!t0) t0=performance.now();
+    if(reduce){ applyPhase(1); renderer.render(scene,camera); playing=false; return; }
+    if(!playing){ playing=true; raf=requestAnimationFrame(frame); }
+  }
+  function stop(){
+    playing=false;
+    if(raf){cancelAnimationFrame(raf);raf=0}
+  }
+  function onGo(i,sl){
+    if(sl===slide){
+      play(true);
+    }else{
+      stop();
+      setCopy(false);
+    }
+  }
+  if(replay){
+    replay.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();play(true)});
+  }
+  addEventListener('resize',()=>{ if(slide.classList.contains('active')){size(); if(!playing&&mode==='webgl'){applyPhase(1);renderer&&renderer.render(scene,camera)} }});
+  D.addEventListener('visibilitychange',()=>{
+    if(D.hidden) stop();
+    else if(slide.classList.contains('active')) play(false);
+  });
+  window.__idea={onGo,play,stop};
 })();
 
 </script>
