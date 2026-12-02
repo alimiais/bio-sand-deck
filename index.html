@@ -251,22 +251,22 @@ h2{font-size:1.45em}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
 
 /* closer 3D idea */
-.slide.closer{padding:0 0 max(5.6em,4.6rem);align-items:stretch}
+.slide.closer{padding:0;align-items:stretch;background:#01061a}
 .slide.closer .wrap{margin:0;max-width:none;width:100%;height:100%;position:relative;gap:0;display:block}
 .idea-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
 .idea-copy{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7em;padding:1.5em 1.5em 5.5em;text-align:center;opacity:0;transform:translateY(1.1em) scale(.98);pointer-events:none;transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
 .idea-copy.show{opacity:1;transform:none}
+.idea-copy .brand,.idea-tag{filter:drop-shadow(0 2px 14px rgba(1,6,26,.9))}
+.idea-pillars li{backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);background:linear-gradient(150deg,rgba(40,90,200,.28),rgba(6,16,48,.55))!important}
 .idea-copy .brand{font:800 clamp(2.2em,8vw,5em)/1 var(--kufi);letter-spacing:.02em;background:linear-gradient(100deg,#fff,var(--em) 55%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;direction:ltr;text-shadow:0 0 40px rgba(46,230,182,.28)}
 .idea-tag{font:600 1.05em/1.6 var(--kufi);color:var(--mu);max-width:22em;text-wrap:balance}
 .idea-pillars{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:.7em;width:min(54em,100%);margin-top:1em;position:relative}
 .idea-pillars::before{content:"";position:absolute;top:-.75em;left:12%;right:12%;height:2px;background:linear-gradient(90deg,transparent,var(--em),var(--gold),var(--cy),transparent);opacity:.8}
 .idea-pillars li{position:relative;padding:1em .8em .9em;border-radius:1em;border:1px solid var(--line);background:linear-gradient(150deg,rgba(255,255,255,.12),rgba(255,255,255,.04));font:700 .95em/1.5 var(--kufi);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 10px 28px rgba(0,0,0,.28)}
 .idea-pillars li::before{content:"";position:absolute;top:-.85em;right:50%;transform:translateX(50%);width:.7em;height:.7em;border-radius:50%;background:linear-gradient(135deg,var(--em),var(--gold));box-shadow:0 0 .8em var(--em)}
-.idea-replay{all:unset;position:absolute;left:50%;bottom:max(5.2em,5rem);transform:translateX(-50%);z-index:5;cursor:pointer;font:700 .85em var(--kufi);color:#06201c;background:linear-gradient(120deg,var(--gold),#fff1c9);padding:.55em 1.25em;border-radius:99px;box-shadow:0 0 1.4em rgba(230,187,106,.4);pointer-events:auto}
-.idea-replay:hover,.idea-replay:focus-visible{filter:brightness(1.08)}
 .slide.idea-fallback .idea-copy{opacity:1;transform:none}
 @media (max-aspect-ratio:1/1),(max-width:760px){
-.slide.closer{padding:0 0 max(5.2em,5.2rem)}
+.slide.closer{padding:0}
 .idea-copy{padding:1.1em .9em 5.4em;gap:.5em}
 .idea-copy .brand{font-size:clamp(1.8em,14vw,3.2em)}
 .idea-tag{font-size:.88em;line-height:1.5}
@@ -274,7 +274,6 @@ h2{font-size:1.45em}
 .idea-pillars::before{display:none}
 .idea-pillars li{padding:.7em .8em;font-size:.86em}
 .idea-pillars li::before{display:none}
-.idea-replay{bottom:max(4.8em,4.6rem);font-size:.8em;padding:.45em 1em}
 }
 
 </style>
@@ -389,19 +388,7 @@ h2{font-size:1.45em}
 <article class="card v rv" style="--d:4"><img class="ico" src="assets/image21.png" alt="" width="64" height="64"><h3>دخول صناديق النمو (<bdi>Growth Equity</bdi>)</h3></article>
 <article class="card v rv" style="--d:5"><img class="ico" src="assets/image21.png" alt="" width="64" height="64"><h3>الطرح العام (<bdi>IPO</bdi>)</h3></article>
 </div></div></section>
-<section class="slide closer" aria-label="شريحة 22"><div class="wrap"><canvas class="idea-canvas" id="idea3d" aria-hidden="true"></canvas>
-<div class="idea-copy" id="ideaCopy">
-<div class="brand">BIO SAND</div>
-<p class="idea-tag">منظومة سعودية للتقنية الحيوية والذكاء السريري</p>
-<ul class="idea-pillars">
-<li>منصة الذكاء السريري (<bdi>Detect &amp; Predict</bdi>)</li>
-<li>مصنع البروتينات والإنزيمات (<bdi>Manufacture</bdi>)</li>
-<li>المختبر الجيني السيادي (<bdi>Genomics Lab</bdi>)</li>
-</ul>
-</div>
-<button type="button" class="idea-replay" id="ideaReplay">إعادة الحركة</button>
-</div></section>
-<section class="slide " aria-label="شريحة 23"><div class="wrap"><header class="hd"><span class="kicker rv" style="--d:0">للتواصل الرسمي</span><h2 class="rv" style="--d:1">لنكمل الخطوة التالية معاً</h2></header>
+<section class="slide " aria-label="شريحة 22"><div class="wrap"><header class="hd"><span class="kicker rv" style="--d:0">للتواصل الرسمي</span><h2 class="rv" style="--d:1">لنكمل الخطوة التالية معاً</h2></header>
 <div class="card gold v rv" style="--d:3" style="align-items:flex-start">
 <span class="tag">الممثلون المعتمدون</span>
 <div class="chips">
@@ -411,6 +398,17 @@ h2{font-size:1.45em}
 </div>
 </div>
 </div></section>
+<section class="slide closer" aria-label="شريحة 23"><div class="wrap"><canvas class="idea-canvas" id="idea3d" aria-hidden="true"></canvas>
+<div class="idea-copy" id="ideaCopy">
+<div class="brand">BIO SAND</div>
+<p class="idea-tag">منظومة سعودية للتقنية الحيوية والذكاء السريري</p>
+<ul class="idea-pillars">
+<li>منصة الذكاء السريري (<bdi>Detect &amp; Predict</bdi>)</li>
+<li>مصنع البروتينات والإنزيمات (<bdi>Manufacture</bdi>)</li>
+<li>المختبر الجيني السيادي (<bdi>Genomics Lab</bdi>)</li>
+</ul>
+</div>
+</div></section>
 </main>
 <nav class="nav" aria-label="التنقل بين الشرائح">
 <button id="prev" aria-label="السابق" title="السابق"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
@@ -418,8 +416,8 @@ h2{font-size:1.45em}
 <button id="next" aria-label="التالي" title="التالي"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
 <button id="fs" aria-label="ملء الشاشة" title="ملء الشاشة"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
 </nav>
-<script src="https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.min.js"></script>
-<script>window.THREE||document.write('<script src="assets/three-0.160.1.min.js"><\/script>')</script>
+<script type="importmap">{"imports":{"three":"./assets/three/three.module.min.js","three/addons/":"./assets/three/addons/"}}</script>
+<script>window.__idea={onGo:function(i,s){}};setTimeout(function(){if(!window.__idea3dBoot){var s=document.querySelector('.slide.closer');s&&s.classList.add('idea-fallback');var c=document.getElementById('idea3d');c&&(c.style.display='none')}},9000)</script>
 <script>
 (function(){
 const D=document,slides=[...D.querySelectorAll('.slide')],N=slides.length;
@@ -520,248 +518,256 @@ if(reduce){frame(performance.now());run=false}else requestAnimationFrame(frame);
 })();
 
 </script>
-<script>
-(function(){
-  const D=document;
-  const canvas=D.getElementById('idea3d');
-  const copy=D.getElementById('ideaCopy');
-  const replay=D.getElementById('ideaReplay');
-  const slide=canvas&&canvas.closest('.slide');
-  if(!canvas||!slide) return;
-  const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
-  const DUR=12500;
-  let mode='off', renderer, scene, camera, group, points, tubes=[], rungMesh;
-  let raf=0, t0=0, playing=false, W=0, H=0, dpr=1;
-  let pos0, posProt, posEnd, posCur, attr;
+<script type="module">
+/* BIO SAND closer: DNA model "DNA Double Helix" by Grab3D (grab3d.com/models/anatomy/dna/), CC0 1.0 */
+import * as THREE from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
+import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
+import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
+import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
+import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 
-  function ease(p){return p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2}
-  function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
-  function mix(a,b,t){return a+(b-a)*t}
-  function canGL(){
-    if(!window.THREE) return false;
-    try{
-      const c=D.createElement('canvas');
-      const gl=c.getContext('webgl',{failIfMajorPerformanceCaveat:false})||c.getContext('experimental-webgl');
-      return !!gl;
-    }catch(e){return false}
-  }
-  function fallback(){
-    mode='fallback';
-    canvas.style.display='none';
-    slide.classList.add('idea-fallback');
-    if(copy) copy.classList.add('show');
-  }
-  function helixPts(phase,n,turns,R,H){
-    const a=new Float32Array((n+1)*3);
-    for(let i=0;i<=n;i++){
-      const t=i/n, ang=t*turns*Math.PI*2+phase;
-      a[i*3]=Math.sin(ang)*R;
-      a[i*3+1]=(t-.5)*H;
-      a[i*3+2]=Math.cos(ang)*R;
+window.__idea3dBoot=1;
+const D=document, canvas=D.getElementById('idea3d'), copy=D.getElementById('ideaCopy');
+const slide=canvas&&canvas.closest('.slide');
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const LOOP=15000;
+let mode='off', renderer, composer, bloom, scene, camera, spin, tilt, dnaMat, pts, ptsMat, gold, goldMat, bokeh=[], dust;
+let raf=0, t0=0, playing=false, W=0, H=0, mobile=false, ready=false, wantPlay=false, L=12;
+
+const cl=(v,a,b)=>Math.max(a,Math.min(b,v)), mix=(a,b,t)=>a+(b-a)*t;
+const ss=(a,b,x)=>{const t=cl((x-a)/(b-a),0,1);return t*t*(3-2*t)};
+function setCopy(on){copy&&copy.classList.toggle('show',!!on)}
+function fallback(){mode='fallback';canvas.style.display='none';slide.classList.add('idea-fallback');setCopy(true)}
+
+/* recolour the pastel atlas: blue/lavender -> glossy deep-blue backbone, rungs -> red / green / yellow / blue */
+function recolor(r,g,b){
+  const mx=Math.max(r,g,b),mn=Math.min(r,g,b),d=mx-mn;let h=0;
+  if(d>1e-4){h=mx===r?((g-b)/d)%6:mx===g?(b-r)/d+2:(r-g)/d+4;h/=6;if(h<0)h+=1}
+  if(h>.54&&h<.9) return [.03,.22,1.0,0];          // backbone
+  if(h<=.075||h>=.9) return [1.0,.09,.12,1];        // A  red
+  if(h<.2) return [1.0,.78,.06,1];                  // T  yellow
+  if(h<.455) return [.12,1.0,.32,1];                // C  green
+  return [.1,.62,1.0,1];                            // G  blue
+}
+const RECOLOR_GLSL=`
+vec3 rc(vec3 c,out float rung){
+  vec3 s=pow(max(c,vec3(0.)),vec3(1./2.2));
+  float mx=max(s.r,max(s.g,s.b)),mn=min(s.r,min(s.g,s.b)),d=mx-mn,h=0.;
+  if(d>1e-4){ if(mx==s.r) h=mod((s.g-s.b)/d,6.); else if(mx==s.g) h=(s.b-s.r)/d+2.; else h=(s.r-s.g)/d+4.; h/=6.; if(h<0.) h+=1.; }
+  rung=1.;
+  if(h>.54&&h<.9){rung=0.;return vec3(.004,.05,.78)*(.7+.5*mx);}
+  if(h<=.075||h>=.9) return vec3(.9,.015,.02);
+  if(h<.2) return vec3(1.,.55,.005);
+  if(h<.455) return vec3(.02,.85,.08);
+  return vec3(.01,.32,1.);
+}
+float hn(vec3 p){return fract(sin(dot(p,vec3(12.9898,78.233,37.719)))*43758.5453);}
+float vn(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
+  return mix(mix(mix(hn(i),hn(i+vec3(1,0,0)),f.x),mix(hn(i+vec3(0,1,0)),hn(i+vec3(1,1,0)),f.x),f.y),
+             mix(mix(hn(i+vec3(0,0,1)),hn(i+vec3(1,0,1)),f.x),mix(hn(i+vec3(0,1,1)),hn(i+vec3(1,1,1)),f.x),f.y),f.z);}
+`;
+function softTex(ring){
+  const c=D.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d');
+  const g=x.createRadialGradient(64,64,0,64,64,64);
+  if(ring){g.addColorStop(0,'rgba(255,255,255,.55)');g.addColorStop(.72,'rgba(255,255,255,.7)');g.addColorStop(.86,'rgba(255,255,255,.95)');g.addColorStop(1,'rgba(255,255,255,0)')}
+  else{g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.25,'rgba(255,255,255,.55)');g.addColorStop(1,'rgba(255,255,255,0)')}
+  x.fillStyle=g;x.fillRect(0,0,128,128);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return t;
+}
+function canGL(){try{const c=D.createElement('canvas');return !!(c.getContext('webgl2')||c.getContext('webgl'))}catch(e){return false}}
+
+async function init(){
+  if(mode!=='off') return; mode='loading';
+  if(!canGL()){fallback();return}
+  try{
+    mobile=innerWidth<760||innerHeight>innerWidth*1.05;
+    renderer=new THREE.WebGLRenderer({canvas,antialias:!mobile,alpha:false,powerPreference:'high-performance'});
+    renderer.setPixelRatio(Math.min(devicePixelRatio||1,mobile?1.25:1.5));
+    renderer.toneMapping=THREE.ACESFilmicToneMapping; renderer.toneMappingExposure=.95;
+    scene=new THREE.Scene();
+    scene.background=new THREE.Color(0x01061a);
+    scene.fog=new THREE.FogExp2(0x02081f,.028);
+    camera=new THREE.PerspectiveCamera(35,1,.05,120);
+    const pm=new THREE.PMREMGenerator(renderer);
+    scene.environment=pm.fromScene(new RoomEnvironment(renderer),.04).texture;
+    scene.add(new THREE.AmbientLight(0x2040a0,.6));
+    const k=new THREE.DirectionalLight(0x7fb0ff,2.0);k.position.set(-4,6,8);scene.add(k);
+    const r=new THREE.PointLight(0xffc46a,40,30,1.6);r.position.set(5,-2,4);scene.add(r);
+    const r2=new THREE.PointLight(0x2a6bff,60,40,1.5);r2.position.set(-6,3,-4);scene.add(r2);
+
+    /* deep blue glow behind the helix + bokeh */
+    const bt=softTex(false), rt=softTex(true);
+    const glow=new THREE.Sprite(new THREE.SpriteMaterial({map:bt,color:0x0b3fc0,transparent:true,opacity:.38,depthWrite:false,fog:false}));
+    glow.position.set(0,0,-18);glow.scale.set(40,30,1);scene.add(glow);
+    const nb=mobile?22:40, cols=[0x2f6dff,0x1aa3ff,0x4b5cff,0xffc25a,0x58c8ff];
+    for(let i=0;i<nb;i++){
+      const s=new THREE.Sprite(new THREE.SpriteMaterial({map:Math.random()<.5?rt:bt,color:cols[i%5],transparent:true,opacity:.08+Math.random()*.16,depthWrite:false,blending:THREE.AdditiveBlending,fog:false}));
+      const z=-4-Math.random()*16, sc=.5+Math.random()*2.6;
+      s.position.set((Math.random()-.5)*(30+(-z)),(Math.random()-.5)*(18+(-z)*.8),z);s.scale.set(sc,sc,1);
+      s.userData={x:s.position.x,y:s.position.y,p:Math.random()*6.28,v:.2+Math.random()*.5,o:s.material.opacity};
+      bokeh.push(s);scene.add(s);
     }
-    return a;
-  }
-  function proteinPts(n){
-    const a=new Float32Array((n+1)*3);
-    for(let i=0;i<=n;i++){
-      const u=i/n*Math.PI*2*4;
-      const r=1.15+.4*Math.sin(u*2)+.18*Math.sin(u*5);
-      a[i*3]=r*Math.sin(u);
-      a[i*3+1]=.85*Math.sin(u*2)*.7 + .25*Math.cos(u*3);
-      a[i*3+2]=r*Math.cos(u*1.15)*.9;
+    /* floating dust */
+    {const n=mobile?350:800,p=new Float32Array(n*3);for(let i=0;i<n;i++){p[i*3]=(Math.random()-.5)*30;p[i*3+1]=(Math.random()-.5)*20;p[i*3+2]=-14+Math.random()*20}
+      const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(p,3));
+      dust=new THREE.Points(g,new THREE.PointsMaterial({map:bt,color:0x7fb2ff,size:.09,transparent:true,opacity:.7,depthWrite:false,blending:THREE.AdditiveBlending}));scene.add(dust)}
+
+    /* model */
+    const loader=new GLTFLoader();loader.setMeshoptDecoder(MeshoptDecoder);
+    const gltf=await loader.loadAsync('assets/dna.glb');
+    let mesh=null;gltf.scene.traverse(o=>{if(o.isMesh&&!mesh)mesh=o});
+    const box=new THREE.Box3().setFromObject(gltf.scene), c=box.getCenter(new THREE.Vector3()), sz=box.getSize(new THREE.Vector3());
+    const old=mesh.material;
+    dnaMat=new THREE.MeshPhysicalMaterial({map:old.map,metalness:.25,roughness:.22,clearcoat:1,clearcoatRoughness:.1,envMapIntensity:.55,side:THREE.DoubleSide});
+    dnaMat.userData.u={uDis:{value:0},uTime:{value:0}};
+    dnaMat.onBeforeCompile=sh=>{
+      Object.assign(sh.uniforms,dnaMat.userData.u);
+      sh.vertexShader=sh.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vLP;').replace('#include <begin_vertex>','#include <begin_vertex>\nvLP=position;');
+      sh.fragmentShader=sh.fragmentShader.replace('#include <common>','#include <common>\nvarying vec3 vLP;uniform float uDis;uniform float uTime;\n'+RECOLOR_GLSL)
+      .replace('#include <map_fragment>',`#include <map_fragment>
+        float isR; vec3 nc=rc(diffuseColor.rgb,isR); diffuseColor.rgb=nc;
+        float nz=vn(vLP*vec3(9.)+uTime*.15)*.7+vn(vLP*vec3(26.))*.3;
+        if(nz<uDis*1.1-.05) discard;
+        float edge=1.-smoothstep(0.,.07,nz-(uDis*1.1-.05));`)
+      .replace('#include <emissivemap_fragment>',`#include <emissivemap_fragment>
+        float fr=pow(1.-abs(dot(normal,normalize(vViewPosition))),2.6);
+        totalEmissiveRadiance+=nc*(isR>.5?.32:.14)+vec3(.1,.35,1.)*fr*.4+vec3(1.,.7,.25)*edge*step(.001,uDis)*3.;`);
+    };
+    mesh.material=dnaMat;
+    const holder=new THREE.Group();holder.add(gltf.scene);gltf.scene.position.sub(c);
+    const longY=sz.y>=sz.x&&sz.y>=sz.z;
+    L=mobile?6.5:11.6; holder.scale.setScalar(L/(longY?sz.y:Math.max(sz.x,sz.z)));
+    spin=new THREE.Group();spin.add(holder);tilt=new THREE.Group();tilt.add(spin);scene.add(tilt);
+    scene.updateMatrixWorld(true);
+
+    /* particle system sampled from the helix surface (colour from the texture) */
+    const geo=mesh.geometry, P=geo.attributes.position, UV=geo.attributes.uv;
+    let img=null;try{const im=old.map&&old.map.image;if(im){const cv=D.createElement('canvas');cv.width=cv.height=256;const x=cv.getContext('2d');x.drawImage(im,0,0,256,256);img=x.getImageData(0,0,256,256).data}}catch(e){}
+    const N=mobile?3000:6500, aH=new Float32Array(N*3),aP=new Float32Array(N*3),aE=new Float32Array(N*3),aC=new Float32Array(N*3),aR=new Float32Array(N*2);
+    const toSpin=new THREE.Matrix4().copy(spin.matrixWorld).invert().multiply(mesh.matrixWorld), v=new THREE.Vector3();
+    const CH=mobile?5:9, chains=[];
+    for(let k=0;k<CH;k++){ /* protein chains: alpha-helix coil wound along a smooth folded backbone */
+      const ctr=new THREE.Vector3((Math.random()-.5)*(mobile?2.6:8.5),(Math.random()-.5)*(mobile?5.2:4.6),(Math.random()-.5)*3);
+      const ctrl=[];let p=ctr.clone();for(let j=0;j<7;j++){ctrl.push(p.clone());p.add(new THREE.Vector3((Math.random()-.5),(Math.random()-.5),(Math.random()-.5)).multiplyScalar(mobile?1.1:1.5))}
+      chains.push(new THREE.CatmullRomCurve3(ctrl));
     }
-    return a;
-  }
-  function endPts(n){
-    /* attractors: center title + three pillars (left, mid, right in view space later mapped) */
-    const a=new Float32Array((n+1)*3);
-    const hubs=[[0,1.15,0],[-2.4,-1.15,0],[0,-1.15,0],[2.4,-1.15,0]];
-    for(let i=0;i<=n;i++){
-      const h=hubs[i%4], j=Math.floor(i/4), sp=0.18;
-      const ang=j*1.7+i;
-      a[i*3]=h[0]+Math.cos(ang)*sp*(1+(j%5)*.12);
-      a[i*3+1]=h[1]+Math.sin(ang)*sp*.6;
-      a[i*3+2]=h[2]+Math.sin(ang*1.3)*sp*.5;
+    const pal=[[.2,.55,1],[1,.75,.25],[.35,.85,1],[1,.85,.45]];
+    for(let i=0;i<N;i++){
+      const j=(Math.random()*P.count)|0; v.fromBufferAttribute(P,j).applyMatrix4(toSpin); aH.set([v.x,v.y,v.z],i*3);
+      let col=[.2,.5,1];
+      if(img&&UV){const u=UV.getX(j),w=UV.getY(j);const px=(cl(Math.floor((u%1+1)%1*255),0,255)+cl(Math.floor((w%1+1)%1*255),0,255)*256)*4;
+        const q=recolor(img[px]/255,img[px+1]/255,img[px+2]/255);col=q[3]?q.slice(0,3):[.25,.55,1]}
+      aC.set(col,i*3);
+      const ch=chains[i%CH], t=Math.floor(i/CH)/(N/CH), base=ch.getPointAt(t), tg=ch.getTangentAt(t);
+      const nrm=new THREE.Vector3(0,1,0).cross(tg).normalize(), bin=tg.clone().cross(nrm), a=t*120;
+      v.copy(base).addScaledVector(nrm,Math.cos(a)*.2).addScaledVector(bin,Math.sin(a)*.2); aP.set([v.x,v.y,v.z],i*3);
+      const th=Math.random()*Math.PI*2, rr=.9+Math.pow(Math.random(),2)*.22;
+      aE.set([Math.cos(th)*rr,Math.sin(th)*rr,(Math.random()-.5)*.5],i*3);
+      aR.set([Math.random(),Math.random()],i*2);
     }
-    return a;
-  }
-  function makeTube(pts, color, radius, segs){
-    const v=[];
-    for(let i=0;i<pts.length;i+=3) v.push(new THREE.Vector3(pts[i],pts[i+1],pts[i+2]));
-    const curve=new THREE.CatmullRomCurve3(v,false,'catmullrom',0.15);
-    const geo=new THREE.TubeGeometry(curve, Math.min(160,v.length*2), radius, segs, false);
-    const mat=new THREE.MeshPhysicalMaterial({
-      color, metalness:.35, roughness:.22, clearcoat:.8, clearcoatRoughness:.2,
-      emissive:color, emissiveIntensity:.22, transparent:true, opacity:0
-    });
-    return new THREE.Mesh(geo, mat);
-  }
-  function init(){
-    if(!canGL()){fallback();return}
-    try{
-      const mobile=innerWidth<760||innerHeight>innerWidth*1.05;
-      const n=mobile?180:280;
-      const turns=7, R=1.05, HH=8.6;
-      renderer=new THREE.WebGLRenderer({canvas, antialias:!mobile, alpha:true, powerPreference:'low-power'});
-      renderer.setClearColor(0x000000,0);
-      renderer.outputColorSpace=THREE.SRGBColorSpace||THREE.sRGBEncoding;
-      scene=new THREE.Scene();
-      camera=new THREE.PerspectiveCamera(42,1,0.08,80);
-      group=new THREE.Group();
-      scene.add(group);
-      const a=helixPts(0,n,turns,R,HH), b=helixPts(Math.PI,n,turns,R,HH);
-      const tubeSeg=mobile?5:7;
-      const tA=makeTube(a,0x2ee6b6,0.075,tubeSeg);
-      const tB=makeTube(b,0xe6bb6a,0.075,tubeSeg);
-      tubes=[tA,tB]; group.add(tA,tB);
-      /* rungs */
-      const rungN=mobile?18:28;
-      const rGeo=new THREE.CylinderGeometry(0.03,0.03,1,6);
-      const rMat=new THREE.MeshPhysicalMaterial({color:0x52d6ff, metalness:.4, roughness:.25, emissive:0x52d6ff, emissiveIntensity:.15, transparent:true, opacity:0});
-      rungMesh=new THREE.InstancedMesh(rGeo,rMat,rungN);
-      const dummy=new THREE.Object3D(), mid=new THREE.Vector3(), up=new THREE.Vector3();
-      for(let i=0;i<rungN;i++){
-        const k=Math.round((i+.5)/rungN*n)*3;
-        const ax=a[k],ay=a[k+1],az=a[k+2], bx=b[k],by=b[k+1],bz=b[k+2];
-        mid.set((ax+bx)/2,(ay+by)/2,(az+bz)/2);
-        const len=Math.hypot(bx-ax,by-ay,bz-az)||1;
-        dummy.position.copy(mid);
-        dummy.scale.set(1,len,1);
-        dummy.lookAt(bx,by,bz);
-        dummy.rotateX(Math.PI/2);
-        dummy.updateMatrix();
-        rungMesh.setMatrixAt(i,dummy.matrix);
-      }
-      group.add(rungMesh);
-      /* particles follow same points (both strands) */
-      const count=(n+1)*2;
-      pos0=new Float32Array(count*3);
-      pos0.set(a,0); pos0.set(b,a.length);
-      posProt=new Float32Array(count*3);
-      const p1=proteinPts(n), p2=proteinPts(n);
-      /* second chain slightly offset */
-      for(let i=0;i<=n;i++){ p2[i*3]+=.35; p2[i*3+1]-=.15; p2[i*3+2]+=.28; }
-      posProt.set(p1,0); posProt.set(p2,p1.length);
-      posEnd=endPts(count-1);
-      posCur=new Float32Array(pos0);
-      const g=new THREE.BufferGeometry();
-      attr=new THREE.BufferAttribute(posCur,3);
-      g.setAttribute('position',attr);
-      const cols=new Float32Array(count*3);
-      for(let i=0;i<count;i++){
-        const gold=i>=n+1;
-        cols[i*3]=gold?0.90:0.18; cols[i*3+1]=gold?0.73:0.90; cols[i*3+2]=gold?0.42:0.71;
-      }
-      g.setAttribute('color',new THREE.BufferAttribute(cols,3));
-      points=new THREE.Points(g,new THREE.PointsMaterial({
-        size:mobile?0.085:0.07, vertexColors:true, transparent:true, opacity:0,
-        depthWrite:false, blending:THREE.AdditiveBlending, sizeAttenuation:true
-      }));
-      group.add(points);
-      const amb=new THREE.AmbientLight(0xb8fff0,0.55);
-      const key=new THREE.DirectionalLight(0xffffff,1.15); key.position.set(4,6,8);
-      const fill=new THREE.DirectionalLight(0x52d6ff,0.45); fill.position.set(-6,-2,4);
-      const rim=new THREE.DirectionalLight(0xe6bb6a,0.4); rim.position.set(0,4,-6);
-      scene.add(amb,key,fill,rim);
-      mode='webgl';
-      size();
-    }catch(e){
-      fallback();
-    }
-  }
-  function size(){
-    if(mode!=='webgl'||!renderer) return;
-    const r=slide.getBoundingClientRect();
-    W=Math.max(1,r.width); H=Math.max(1,r.height);
-    dpr=Math.min(devicePixelRatio||1,1.5);
-    renderer.setPixelRatio(dpr);
-    renderer.setSize(W,H,false);
-    camera.aspect=W/H; camera.updateProjectionMatrix();
-  }
-  function setCopy(on){ if(copy) copy.classList.toggle('show',!!on); }
-  function applyPhase(u){
-    /* u 0..1 over DUR */
-    const rot=u*Math.PI*1.15;
-    group.rotation.y=rot;
-    group.rotation.x=Math.sin(u*Math.PI)*0.12;
-    /* camera path */
-    let camX=0,camY=0,camZ=16, lookY=0, lookZ=0, fov=42, tubeOp=0, rungOp=0, ptsOp=0;
-    if(u<.18){
-      const e=ease(u/.18);
-      tubeOp=e; rungOp=e*.9; camZ=mix(18,14,e); camY=0;
-    }else if(u<.38){
-      const e=ease((u-.18)/.20);
-      tubeOp=1; rungOp=.9; camZ=mix(14,5.2,e); camY=mix(0,-1.2,e);
-      group.scale.setScalar(mix(1,1.25,e));
-    }else if(u<.58){
-      const e=ease((u-.38)/.20);
-      tubeOp=1; rungOp=mix(.9,.2,e); camZ=mix(5.2,0.55,e); camY=mix(-1.2,0,e);
-      lookY=mix(0,2.8,e); fov=mix(42,62,e);
-      group.scale.setScalar(1.25);
-    }else if(u<.78){
-      const e=ease((u-.58)/.20);
-      tubeOp=mix(1,0,e); rungOp=mix(.2,0,e); ptsOp=mix(.15,1,e);
-      camZ=mix(0.55,9,e); camY=mix(0,0.4,e); fov=mix(62,40,e);
-      group.scale.setScalar(mix(1.25,1,e));
-      /* helix -> protein */
-      for(let i=0;i<posCur.length;i++) posCur[i]=mix(pos0[i],posProt[i],e);
-      attr.needsUpdate=true;
-    }else{
-      const e=ease((u-.78)/.22);
-      tubeOp=0; rungOp=0; ptsOp=mix(1,.85,e);
-      camZ=mix(9,11.5,e); camY=0; fov=40;
-      group.rotation.y=rot+e*.3;
-      for(let i=0;i<posCur.length;i++) posCur[i]=mix(posProt[i],posEnd[i],e);
-      attr.needsUpdate=true;
-    }
-    camera.fov=fov; camera.updateProjectionMatrix();
-    camera.position.set(camX,camY,camZ);
-    camera.lookAt(0,lookY,lookZ);
-    tubes.forEach(t=>{t.material.opacity=tubeOp});
-    if(rungMesh) rungMesh.material.opacity=rungOp;
-    if(points) points.material.opacity=ptsOp;
-    setCopy(u>.86);
-  }
-  function frame(now){
-    if(!playing||mode!=='webgl') return;
-    const u=clamp((now-t0)/DUR,0,1);
-    applyPhase(reduce?1:u);
-    renderer.render(scene,camera);
-    if(u>=1){playing=false;raf=0;return}
-    raf=requestAnimationFrame(frame);
-  }
-  function play(fromStart){
-    if(mode==='off') init();
-    if(mode==='fallback'){ setCopy(true); return; }
-    if(mode!=='webgl') return;
-    size();
-    if(fromStart!==false){ t0=performance.now(); setCopy(reduce); }
-    else if(!t0) t0=performance.now();
-    if(reduce){ applyPhase(1); renderer.render(scene,camera); playing=false; return; }
-    if(!playing){ playing=true; raf=requestAnimationFrame(frame); }
-  }
-  function stop(){
-    playing=false;
-    if(raf){cancelAnimationFrame(raf);raf=0}
-  }
-  function onGo(i,sl){
-    if(sl===slide){
-      play(true);
-    }else{
-      stop();
-      setCopy(false);
-    }
-  }
-  if(replay){
-    replay.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();play(true)});
-  }
-  addEventListener('resize',()=>{ if(slide.classList.contains('active')){size(); if(!playing&&mode==='webgl'){applyPhase(1);renderer&&renderer.render(scene,camera)} }});
-  D.addEventListener('visibilitychange',()=>{
-    if(D.hidden) stop();
-    else if(slide.classList.contains('active')) play(false);
-  });
-  window.__idea={onGo,play,stop};
-})();
+    const pg=new THREE.BufferGeometry();
+    pg.setAttribute('position',new THREE.BufferAttribute(aH,3));pg.setAttribute('aP',new THREE.BufferAttribute(aP,3));
+    pg.setAttribute('aE',new THREE.BufferAttribute(aE,3));pg.setAttribute('aC',new THREE.BufferAttribute(aC,3));pg.setAttribute('aR',new THREE.BufferAttribute(aR,2));
+    ptsMat=new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,
+      uniforms:{uA:{value:0},uB:{value:0},uO:{value:0},uT:{value:0},uSpin:{value:new THREE.Matrix4()},uHalo:{value:new THREE.Vector2(5,3)},uS:{value:1},uMap:{value:bt}},
+      vertexShader:`attribute vec3 aP,aE,aC;attribute vec2 aR;uniform float uA,uB,uT,uS;uniform mat4 uSpin;uniform vec2 uHalo;varying vec3 vC;varying float vA;varying float vP;
+      void main(){
+        float ta=smoothstep(0.,1.,clamp(uA*1.6-aR.x*.6,0.,1.)), tb=smoothstep(0.,1.,clamp(uB*1.6-aR.y*.6,0.,1.));
+        vec3 h=(uSpin*vec4(position,1.)).xyz;
+        vec3 p=aP+vec3(sin(uT*.6+aR.x*20.),cos(uT*.5+aR.y*17.),sin(uT*.4+aR.x*9.))*.08;
+        float ang=uT*.12;vec3 e=vec3(aE.x*cos(ang)-aE.y*sin(ang),aE.x*sin(ang)+aE.y*cos(ang),aE.z);e.xy*=uHalo;
+        vec3 q=mix(h,p,ta);q=mix(q,e,tb);q.xy*=1.-.75*sin(3.14159*tb)*.8;
+        q+=vec3(0.,0.,1.)*sin(3.14159*ta)*(aR.y-.5)*2.5;
+        vC=mix(mix(aC,vec3(.35,.7,1.),ta*.5),mix(vec3(.4,.75,1.),vec3(1.,.78,.35),step(.62,aR.x)),tb);
+        vA=.55+.45*sin(uT*3.+aR.y*40.);vP=ta*(1.-tb);
+        vec4 mv=modelViewMatrix*vec4(q,1.);gl_Position=projectionMatrix*mv;
+        gl_PointSize=uS*(1.4+aR.x*2.2+tb*1.2+vP*1.4)*(9./-mv.z);}`,
+      fragmentShader:`uniform float uO;uniform sampler2D uMap;varying vec3 vC;varying float vA;varying float vP;
+      void main(){vec4 m=texture2D(uMap,gl_PointCoord);gl_FragColor=vec4(vC*(1.15+vP*.9),m.a*uO*vA*.9);}`});
+    pts=new THREE.Points(pg,ptsMat);pts.frustumCulled=false;scene.add(pts);
+
+    /* gold sparkles riding on the helix */
+    {const n=mobile?90:180,p=new Float32Array(n*3),r=new Float32Array(n);
+      for(let i=0;i<n;i++){const j=(Math.random()*P.count)|0;v.fromBufferAttribute(P,j).applyMatrix4(toSpin).multiplyScalar(1.04);p.set([v.x,v.y,v.z],i*3);r[i]=Math.random()}
+      const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(p,3));g.setAttribute('aR',new THREE.BufferAttribute(r,1));
+      goldMat=new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,uniforms:{uT:{value:0},uO:{value:1},uS:{value:1},uMap:{value:bt}},
+        vertexShader:`attribute float aR;uniform float uT,uS;varying float vA;void main(){vA=pow(.5+.5*sin(uT*2.2+aR*60.),3.);vec4 mv=modelViewMatrix*vec4(position,1.);gl_Position=projectionMatrix*mv;gl_PointSize=uS*(8.+aR*12.)*(10./-mv.z)*(.4+vA);}`,
+        fragmentShader:`uniform float uO;uniform sampler2D uMap;varying float vA;void main(){float a=texture2D(uMap,gl_PointCoord).a;gl_FragColor=vec4(vec3(1.,.74,.3)*2.2,a*vA*uO);}`});
+      gold=new THREE.Points(g,goldMat);gold.frustumCulled=false;spin.add(gold)}
+
+    composer=new EffectComposer(renderer);
+    composer.addPass(new RenderPass(scene,camera));
+    bloom=new UnrealBloomPass(new THREE.Vector2(256,256),mobile?.6:.7,.5,.5);composer.addPass(bloom);
+    composer.addPass(new OutputPass());
+    mode='webgl';ready=true;size();
+    window.__idea3d={mode,get scene(){return scene},get camera(){return camera},THREE};
+    if(wantPlay) play(true);
+  }catch(e){console.warn('idea3d fallback',e);fallback()}
+}
+function size(){
+  if(mode!=='webgl') return;
+  const r=slide.getBoundingClientRect();W=Math.max(1,r.width|0);H=Math.max(1,r.height|0);
+  const m2=W<760||H>W*1.05;
+  renderer.setSize(W,H,false);composer.setSize(W,H);
+  if(mobile) composer.setPixelRatio(1);
+  camera.aspect=W/H;camera.updateProjectionMatrix();
+  const s=renderer.getPixelRatio();ptsMat.uniforms.uS.value=s*(m2?1.35:1.25);goldMat.uniforms.uS.value=s;
+  /* halo just outside the title block */
+  const vh=2*13*Math.tan(THREE.MathUtils.degToRad(17.5)), vw=vh*camera.aspect;
+  ptsMat.uniforms.uHalo.value.set(vw*.46,vh*.43);
+  tilt.rotation.z=m2?-.32:-1.0;tilt.rotation.x=.18;
+  tilt.position.set(m2?0:0.3,m2?.25:.1,0);
+}
+/* timeline (seconds in a 15 s loop) */
+function apply(t){
+  const s=t/1000, m2=W<760||H>W*1.05, u=dnaMat.userData.u;
+  u.uTime.value=s;ptsMat.uniforms.uT.value=s;goldMat.uniforms.uT.value=s;
+  spin.rotation.y=s*.55;
+  const assemble=1-ss(0,1.6,s), dissolve=ss(5.6,8.0,s), back=ss(13.6,15,s);
+  u.uDis.value=Math.max(assemble,dissolve*(1-back),0);
+  if(s>13.6) u.uDis.value=1-back;
+  const meshOn=u.uDis.value<.999;spin.children[0].visible=meshOn;
+  goldMat.uniforms.uO.value=(1-ss(5.4,6.6,s))+ss(13.8,15,s);
+  ptsMat.uniforms.uSpin.value.copy(spin.matrixWorld);
+  ptsMat.uniforms.uA.value=ss(6.4,9.2,s);ptsMat.uniforms.uB.value=ss(9.6,11.4,s)*(1-ss(13.6,14.6,s));
+  if(s>13.6){ptsMat.uniforms.uA.value=1-ss(13.6,14.6,s)}
+  ptsMat.uniforms.uO.value=ss(5.6,6.6,s)*(1-ss(13.9,14.9,s));
+  /* camera: wide -> glide in close to the helix -> pull back for the title */
+  const zin=ss(3.0,7.4,s), zout=ss(6.8,9.4,s), zr=ss(13.4,15,s);
+  const far=m2?18:16, near=m2?5.2:5.6, endZ=13;
+  let z=mix(far,near,zin);z=mix(z,endZ,zout);z=mix(z,far,zr);
+  const ox=Math.sin(s*.35)*.6*(1-zout), oy=Math.cos(s*.3)*.35;
+  camera.position.set(ox,oy,z);camera.lookAt(0,0,0);
+  camera.rotation.z+=Math.sin(s*.2)*.03;
+  setCopy(s>10.4&&s<13.9);
+  for(const b of bokeh){const d=b.userData;b.position.x=d.x+Math.sin(s*d.v*.3+d.p)*1.2;b.position.y=d.y+Math.cos(s*d.v*.25+d.p)*.8;b.material.opacity=d.o*(.75+.25*Math.sin(s*d.v+d.p))}
+  dust.rotation.y=s*.01;dust.position.y=Math.sin(s*.1)*.3;
+}
+function frame(now){
+  if(!playing) return;
+  apply((now-t0)%LOOP);composer.render();raf=requestAnimationFrame(frame);
+}
+function play(fromStart){
+  wantPlay=true;
+  if(mode==='off'){init();return}
+  if(mode==='fallback'){setCopy(true);return}
+  if(mode!=='webgl') return;
+  size();
+  if(fromStart||!t0) t0=performance.now();
+  if(reduce){apply(11500);composer.render();setCopy(true);return}
+  if(!playing){playing=true;raf=requestAnimationFrame(frame)}
+}
+function stop(){wantPlay=false;playing=false;if(raf){cancelAnimationFrame(raf);raf=0}}
+function onGo(i,sl){if(sl===slide)play(true);else{stop();if(mode!=='fallback')setCopy(false)}}
+if(slide){
+  addEventListener('resize',()=>{if(slide.classList.contains('active'))size()});
+  D.addEventListener('visibilitychange',()=>{if(D.hidden){playing=false;cancelAnimationFrame(raf)}else if(slide.classList.contains('active'))play(false)});
+  window.__idea={onGo,play,stop,seek:t=>{t0=performance.now()-t}};
+  if(slide.classList.contains('active')) play(true);
+  else if('requestIdleCallback' in window) requestIdleCallback(()=>{if(mode==='off')init()},{timeout:4000});
+}
 
 </script>
 </body>
